@@ -1,6 +1,8 @@
 The Cook-E repository is located at https://github.com/Cook-E-team/Cook-E .
 
-To get the code, either use Git:
+Stable source and binary releases are available on [the releases page](https://github.com/Cook-E-team/Cook-E/releases).
+
+To get the latest development code, either use Git:
 
     $ git clone https://github.com/Cook-E-team/Cook-E.git
 
