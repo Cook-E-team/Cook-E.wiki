@@ -1,5 +1,7 @@
 Welcome to the Cook-E wiki!
 
+[[Contribution Guidelines]]
+
 ## Index ##
 
 [[Getting the Code]]
