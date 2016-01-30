@@ -1,0 +1,1 @@
+The Cook-E project uses the [GitHub integrated issue tracker](https://github.com/Cook-E-team/Cook-E/issues)
