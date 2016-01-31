@@ -7,5 +7,6 @@ The directory structure of Cook-E is typical of Android applications.
         * `androidTest` - Android-specific test code
         * `main` - Primary code
         * `test` - Test code
+* `bin` - Scripts used for project management
 * `build` - Products of the build system
 * `gradle` - Storage used by Gradle
